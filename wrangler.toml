@@ -1,0 +1,7 @@
+name = "an-app-json-patch-lab"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-json-patch-lab.sorcora.com"
+custom_domain = true
